@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Carter+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet');
+
+
+body{
+  background-color: #E5E5E5;
+}
+.card{
+  display:flex;
+  gap:50px;
+}
+.card1{
+  display:flex;
+  gap:50px;
+  flex-direction: column;
+}
+.list1{
+  border-radius: 1px solid #e20d0d;
+  width:fit-content ;
+}
+.header {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  text-align: center;
+}
+.list1{
+  border: 1px solid rgb(239 211 20 / 32%);;
+  border-radius: 12px;
+  background-color: #ffffff;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  height: 256px;
+}
+img{
+  border-radius: 12px;
+  border: #E5E5E5;
+  display: flex;
+  justify-content: center;
+}
+p{
+  margin: 0px;
+  font-weight: 550;
+  font-style: normal;
+   font-family: "Playfair Display", serif;
+   font-optical-sizing: auto;
+}
+h4{
+ margin: 0px;
+  font-weight: 700;
+  font-style: normal;
+   font-family: "Playfair Display", serif;
+   font-optical-sizing: auto;
+}
+
+button{
+  background-color: #5C4AE0;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  margin-top: 20px;
+  height: 40px;
+}
